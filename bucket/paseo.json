@@ -1,16 +1,16 @@
 {
-    "version": "0.21.0",
+    "version": "0.21.1",
     "description": "Orchestrate multiple coding agents from desktop and mobile",
     "homepage": "https://paseo.sh",
     "license": "AGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/getpaseo/paseo/releases/download/v0.21.0/Paseo-Setup-0.21.0-x64.zip",
-            "hash": "dfe1911d48089fa6a1ab0816a34c1cce1f37285e77b542726aa5668fdf10dcf0"
+            "url": "https://github.com/getpaseo/paseo/releases/download/v0.21.1/Paseo-Setup-0.21.1-x64.zip",
+            "hash": "0ca7b5045aafefc55925a8aeea8b841eabff190a0ed59587c5b6924b23bc6be9"
         },
         "arm64": {
-            "url": "https://github.com/getpaseo/paseo/releases/download/v0.21.0/Paseo-Setup-0.21.0-arm64.zip",
-            "hash": "c3b27f397010b3dabf8b95ca77acd994a6caa7fde9e0d3362d2eb7512d5e6fbe"
+            "url": "https://github.com/getpaseo/paseo/releases/download/v0.21.1/Paseo-Setup-0.21.1-arm64.zip",
+            "hash": "83fbf135d5214df3e6adae50029002758a1f3b37c432cee85a36bde8a43188d9"
         }
     },
     "bin": [
